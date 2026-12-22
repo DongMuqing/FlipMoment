@@ -1,0 +1,45 @@
+# Private signing material and local credentials
+.sign/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.pass
+pass
+key.properties
+keystore.properties
+local.properties
+.env
+.env.*
+
+# Downloaded build tools, intermediate artifacts and release binaries
+/sdk/
+/tools/
+/out.*/
+/build/
+/dist/
+/target/
+/tests/bin/
+*.deb
+*.tar.xz
+*.apk
+*.aab
+*.idsig
+*.so
+*.class
+*.dex
+*.rlib
+*.zip
+
+# Local development
+__pycache__/
+*.py[cod]
+.gradle/
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
